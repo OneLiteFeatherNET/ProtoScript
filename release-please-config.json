@@ -8,5 +8,6 @@
       "package-name": "ProtoScript",
       "changelog-path": "CHANGELOG.md"
     }
-  }
+  },
+  "bootstrap-sha": "cf63787bfc5d74952ec5e4fd37cab5d426b205e8"
 }
